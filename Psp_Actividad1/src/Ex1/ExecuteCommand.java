@@ -9,7 +9,7 @@ public class ExecuteCommand {
 	public static void main(String[] args) throws IOException, InterruptedException {
 		
 		BufferedReader input = new BufferedReader(new InputStreamReader(System.in));
-		
+		//jj
 		System.out.println("Type your command");
 		String comand = input.readLine();
 		
